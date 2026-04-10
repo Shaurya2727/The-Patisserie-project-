@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Patisserie creates fully custom cakes, cookies, brownies, and sweet treats for celebrations in your local community. Order easily on WhatsApp.">
+  <title>The Patisserie | Custom Bakes for Every Occasion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="The Patisserie home">
+        <img class="brand-mark" src="assets/Wordmark.webp" alt="The Patisserie wordmark">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="site-menu">
+        <a href="index.html#menu">Menu</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="about.html">About</a>
+        <a href="index.html#inquiry">Inquiry</a>
+        <a class="button button-nav" href="#" data-whatsapp-link data-message="Hello! I would like to place an order with The Patisserie.">Order on WhatsApp</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Handcrafted from a home kitchen</p>
+        <h1>Celebration cakes and sweet bakes made with care.</h1>
+        <p class="hero-text">The Patisserie creates fully custom cakes, cookies, brownies, and confectionery for birthdays, gatherings, gifting, and everyday indulgence. Menu favorites are available, and bespoke orders are welcome from flavor to finish.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#" data-whatsapp-link data-message="Hello! I would love to place a custom order with The Patisserie. Please share availability.">Order on WhatsApp</a>
+          <a class="button button-secondary" href="#menu">Explore the menu</a>
+        </div>
+        <ul class="hero-points" aria-label="Highlights">
+          <li>Fully custom cakes and sweet orders</li>
+          <li>Freshly prepared for pickup</li>
+          <li>Design ideas, flavors, and dietary notes welcome</li>
+        </ul>
+      </div>
+      <div class="hero-showcase" aria-label="Featured bakes">
+        <article class="showcase-card">
+          <img src="assets/Rich Chocolate.webp" alt="Rich Chocolate cake">
+          <div class="showcase-card__body">
+            <p class="showcase-label">Signature Cake</p>
+            <h2>Rich Chocolate</h2>
+            <p>Deep cocoa layers made for birthdays and intimate celebrations.</p>
+          </div>
+        </article>
+        <article class="showcase-card showcase-card--accent">
+          <img src="assets/Chocolate Chip Cookies.webp" alt="Chocolate Chip Cookies">
+          <div class="showcase-card__body">
+            <p class="showcase-label">Bestseller Treat</p>
+            <h2>Chocolate Chip Cookies</h2>
+            <p>Golden edges, gooey centers, and plenty of comfort in every bite.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-story" aria-labelledby="story-title">
+      <div class="section-heading">
+        <p class="eyebrow">Why locals come back</p>
+        <h2 id="story-title">Warm service, thoughtful details, and bakes worth sharing.</h2>
+      </div>
+      <div class="story-grid">
+        <article class="story-card">
+          <h3>Made to order</h3>
+          <p>Each bake is prepared from a home kitchen with attention to freshness, taste, and occasion-ready presentation.</p>
+        </article>
+        <article class="story-card">
+          <h3>Simple ordering</h3>
+          <p>Choose a menu favorite or start a fully custom request, then place your order directly through WhatsApp in a few taps.</p>
+        </article>
+        <article class="story-card">
+          <h3>Fully custom orders</h3>
+          <p>From flavor ideas to occasion styling, full custom orders are welcome alongside dietary preferences and special instructions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-featured" aria-labelledby="featured-title">
+      <div class="section-heading">
+        <p class="eyebrow">Featured favorites</p>
+        <h2 id="featured-title">A few house favorites for celebrations and gifting.</h2>
+      </div>
+      <div class="featured-grid" id="featured-grid"></div>
+    </section>
+
+    <section class="section section-menu" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <p class="eyebrow">Menu</p>
+        <h2 id="menu-title">Browse cakes and confectionery.</h2>
+        <p class="section-intro">Select a category, review the price, and place an order straight from the card, or use the inquiry form for a fully custom request.</p>
+      </div>
+      <div class="filter-bar" role="toolbar" aria-label="Filter menu items">
+        <button class="filter-button is-active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="cakes">Cakes</button>
+        <button class="filter-button" type="button" data-filter="confectionery">Confectionery</button>
+      </div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section section-faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-heading">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Helpful answers before you order.</h2>
+      </div>
+      <div class="faq-list" id="faq-list"></div>
+    </section>
+
+    <section class="section section-inquiry" id="inquiry" aria-labelledby="inquiry-title">
+      <div class="inquiry-copy">
+        <p class="eyebrow">Custom requests</p>
+        <h2 id="inquiry-title">Share your inquiry and continue the conversation on WhatsApp.</h2>
+        <p>If you need a fully custom cake, a dessert selection for an event, a larger order, or special instructions, send the details here. The form validates required fields and prepares a pre-filled WhatsApp message for easy follow-up.</p>
+        <div class="pickup-note">
+          <h3>Order note</h3>
+          <p>Orders are currently for collection only, and earlier notice is always helpful. A minimum of 24 hours is recommended.</p>
+        </div>
+      </div>
+      <form class="inquiry-form" id="inquiry-form" novalidate>
+        <label for="customer-name">Name</label>
+        <input id="customer-name" name="name" type="text" placeholder="Your full name" required>
+
+        <label for="customer-email">Email</label>
+        <input id="customer-email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="customer-phone">Phone</label>
+        <input id="customer-phone" name="phone" type="tel" placeholder="Your contact number" required>
+
+        <label for="occasion-date">Collection date</label>
+        <input id="occasion-date" name="date" type="date" required>
+
+        <label for="customer-request">What would you like to order?</label>
+        <textarea id="customer-request" name="message" rows="5" placeholder="Tell us the product or custom idea, quantity, occasion, and any dietary or design preferences." required></textarea>
+
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <button class="button button-primary" type="submit">Send inquiry on WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <img class="footer-mark" src="assets/Wordmark.webp" alt="The Patisserie wordmark">
+    </div>
+
+  </footer>
+
+  <div class="floating-actions" aria-label="Quick actions">
+    <button class="basket-toggle" type="button" aria-label="Open basket" aria-expanded="false" aria-controls="basket-drawer" data-basket-toggle>
+      <span class="basket-toggle__label">Basket</span>
+      <span class="basket-count" data-basket-count>0</span>
+    </button>
+    <button class="top-button" type="button" aria-label="Jump to top" data-top-button>Top</button>
+  </div>
+
+  <div class="basket-backdrop" data-basket-backdrop></div>
+  <aside class="basket-drawer" id="basket-drawer" aria-hidden="true" aria-labelledby="basket-title">
+    <div class="basket-drawer__header">
+      <div>
+        <p class="eyebrow">Saved order</p>
+        <h2 id="basket-title">Your basket</h2>
+      </div>
+      <button class="basket-close" type="button" aria-label="Close basket" data-basket-close>Close</button>
+    </div>
+    <div class="basket-drawer__body">
+      <p class="basket-empty" data-basket-empty>Your basket is empty. Add a menu item to get started.</p>
+      <div class="basket-items" data-basket-items></div>
+    </div>
+    <div class="basket-drawer__footer">
+      <div class="basket-total">
+        <span>Estimated total</span>
+        <strong data-basket-total>0 Rs</strong>
+      </div>
+      <button class="button button-primary basket-checkout" type="button" data-basket-checkout>
+        Checkout on WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
